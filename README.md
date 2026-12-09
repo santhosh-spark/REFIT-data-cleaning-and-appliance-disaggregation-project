@@ -15,24 +15,24 @@ The emphasis is on transparent preprocessing, simple modelling choices and hones
 ## Repository structure
 
 ```text
-Flock_REFIT_Disaggregation_Repository/
-├── README.md
-├── DATA.md
-├── RESULTS.md
-├── Recommendation.md
-├── requirements.txt
-├── .gitignore
+REFIT-data-cleaning-and-appliance-disaggregation-project/
+│
+├── images/
+│   ├── hourly_usage.webp
+│   ├── weekday_usage.webp
+│   ├── aggregate_vs_washing_machine.webp
+│   ├── cycle_detection_example.webp
+│   └── cycle_comparison.webp
+│
 ├── notebooks/
 │   ├── 01_house1_raw_preprocessing.ipynb
 │   ├── 02_washing_machine_eda.ipynb
 │   └── 03_appliance_disaggregation.ipynb
-└── results/
-    ├── section2/
-    │   ├── section2_data_quality.csv
-    │   ├── section2_household_comparison.csv
-    │   ├── section2_hourly_patterns.csv
-    │   ├── section2_weekday_patterns.csv
-    │   └── household cycle CSV files
+│
+├── README.md
+├── DATA.md
+├── RESULTS.md
+└── Recommendation.md
 
 ## Dataset
 
