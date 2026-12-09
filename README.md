@@ -33,6 +33,8 @@ Flock_REFIT_Disaggregation_Repository/
     │   ├── section2_hourly_patterns.csv
     │   ├── section2_weekday_patterns.csv
     │   └── household cycle CSV files
+    └── section3/
+        └── generated when notebook 03 is run
 ```
 
 ## Dataset
